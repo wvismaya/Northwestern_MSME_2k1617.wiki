@@ -2,5 +2,5 @@ This is a repository for all projects done during MSME program, Northwestern Uni
 
 1. Modeling and Control of NonLinear Dynamics
 2. Introduction to Deep Learning
-3. Mechatronics
+3. 
 4. Numerical Methods for Random Processes
